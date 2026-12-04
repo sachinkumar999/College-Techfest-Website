@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Techfest</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f6fb; color: #20243a; }
+    header { background: #202b55; color: white; padding: 18px 8%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; margin-left: 16px; }
+    .hero { text-align: center; padding: 75px 20px; background: linear-gradient(135deg, #344b91, #6579cf); color: white; }
+    .hero h1 { font-size: 2.4rem; }
+    .button { display: inline-block; margin-top: 15px; padding: 12px 22px; background: #ffca58; color: #20243a; text-decoration: none; border-radius: 6px; font-weight: bold; }
+    main { max-width: 950px; margin: 38px auto; padding: 0 20px; }
+    .events { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; }
+    .card { background: white; padding: 20px; border-radius: 9px; box-shadow: 0 3px 12px #00000012; }
+    footer { text-align: center; padding: 18px; background: #202b55; color: white; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>College Techfest</strong>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="events.php">Events</a>
+      <a href="login.php">Login</a>
+      <a href="register.php">Register</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to College Techfest 2027</h1>
+    <p>Explore technology, showcase your skills, and compete with the best.</p>
+    <a class="button" href="events.php">Explore Events</a>
+  </section>
+
+  <main>
+    <h2>Featured Activities</h2>
+    <div class="events">
+      <article class="card">
+        <h3>Coding Competition</h3>
+        <p>Test your programming and problem-solving skills.</p>
+      </article>
+      <article class="card">
+        <h3>Hackathon</h3>
+        <p>Build creative solutions with your team.</p>
+      </article>
+      <article class="card">
+        <h3>Technical Quiz</h3>
+        <p>Challenge your knowledge of technology.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer>&copy; 2027 College Techfest. All rights reserved.</footer>
+</body>
+</html>
